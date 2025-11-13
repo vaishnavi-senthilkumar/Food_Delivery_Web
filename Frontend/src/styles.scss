@@ -1,0 +1,165 @@
+/* Custom variables */
+$primary: #FC8019;
+$orange: #FF6B23;
+
+/* Import Bootstrap CSS directly instead of SCSS */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+/* Additional custom styles */
+body {
+  font-family: 'Helvetica', Arial, sans-serif;
+}
+
+.bg-orange {
+  background-color: $orange;
+}
+
+.text-orange {
+  color: $primary;
+}
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Custom styling for food items */
+  .food-item {
+    transition: transform 0.3s ease;
+    cursor: pointer;
+  }
+  
+  .food-item:hover {
+    transform: scale(1.05);
+  }
+  
+  /* For better mobile responsiveness */
+  @media (max-width: 768px) {
+    .food-item img {
+      width: 80px !important;
+      height: 80px !important;
+    }
+  }
+  /* Base styles */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  /* Hero section with background image */
+  .hero-section {
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                      url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    position: relative;
+  }
+  
+  /* Animated text styling */
+  .animated-text {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    animation: fadeIn 2s;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  .highlight {
+    color: #FC8019;
+    position: relative;
+    display: inline-block;
+  }
+  
+  .highlight::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 10px;
+    background-color: rgba(252, 128, 25, 0.3);
+    bottom: 5px;
+    left: 0;
+    z-index: -1;
+    animation: widthAnim 1.5s ease-in-out;
+  }
+  
+  @keyframes widthAnim {
+    from { width: 0; }
+    to { width: 100%; }
+  }
+  
+  /* Service cards styling */
+  .service-cards-container {
+    margin-top: 30px;
+  }
+  
+  .service-card {
+    height: 100%;
+    min-height: 230px;
+    border-radius: 15px !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  }
+  
+  .card-title {
+    font-size: 2rem;
+    color: #333;
+  }
+  
+  .offer-text {
+    color: #FC8019;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+  }
+  
+  /* Custom button styling */
+  .btn-primary {
+    background-color: #FC8019;
+    border-color: #FC8019;
+    transition: all 0.3s ease;
+    font-weight: 600;
+  }
+  
+  .btn-primary:hover {
+    background-color: #e67216;
+    border-color: #e67216;
+    transform: scale(1.05);
+  }
+  
+  /* Food items styling */
+  .food-item {
+    transition: transform 0.3s ease;
+    cursor: pointer;
+  }
+  
+  .food-item:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .animated-text {
+      font-size: 2rem;
+    }
+    
+    .food-item img {
+      width: 80px !important;
+      height: 80px !important;
+    }
+    
+    .service-card {
+      margin-bottom: 20px !important;
+    }
+  }
